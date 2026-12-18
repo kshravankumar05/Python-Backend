@@ -1,0 +1,12 @@
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: 'Python 101' is already borrowed
+Alice now has: ['Python 101', 'Tech Monthly', 'The Matrix']
+Could not borrow: Alice has reached the limit of 3 items
+Could not return: Bob has not borrowed 'The Matrix'
+Alice returned: Python 101 - late fee: Rs 4
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Tech Monthly issue 45 (ID 2) -> late fee for 3 days: Rs 3
+DVD: The Matrix (136 min, ID 3) -> late fee for 3 days: Rs 15
+Direct access failed: 'DVD' object has no attribute '__available'
+Is DVD available? False
+Total items created: 4
